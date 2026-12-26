@@ -84,6 +84,7 @@ python betik/grafik.py
 ## Kaynaklar
 
 - T-Motor, *VELOX V2207 V3 Specifications & Test Report* (`T-MOTOR T5143S-3`, `1950KV`).
+https://www.t-hobby.com/products/tmotor-velox-v2207-v3-motor
 
 ## Lisans
 
