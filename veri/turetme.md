@@ -43,16 +43,18 @@ $$I_{\text{teori}} = \frac{P_{\text{elec, teori}}}{V}$$
 
 ## 4. Datasheet Tabanlı Tahmin: İnterpolasyon ve Ekstrapolasyon
 
-Test tablosundaki ölçüm noktaları gaz yüzdesine göre $\text{\%20}$ ile $\text{\%100}$ arasındadır. İstenen $T_{\text{hover}}$ noktasına göre iki rejim tanımlanır:
+Test tablosundaki ölçüm noktaları gaz yüzdesine göre %20 ile %100 arasındadır. İstenen $T_{\text{hover}}$ noktasına göre iki rejim tanımlanır (aşağıda $T_{20}$ ve $P_{20}$, %20 gazdaki ölçüm değerlerini gösterir):
 
-1. **İnterpolasyon rejimi ($T_{\text{hover}} \ge T_{20\%}$):** Ardışık iki ölçüm noktası arasında doğrusal interpolasyon uygulanır (`numpy.interp`).
-2. **Ekstrapolasyon rejimi ($T_{\text{hover}} < T_{20\%}$):** Test verisinin en düşük noktası (`224.2 g`, `%20` gaz) altındaki hafif kalkış ağırlıkları için iki ayrı yaklaşım yan yana hesaplanarak model belirsizliği görünür kılınır:
-   * **Doğrusal taban:** $(0\thinspace\text{g}, 0\thinspace\text{W}, \text{\%0})$ noktası ile `%20` ölçüm noktası arasında doğru çizilir.
+1. **İnterpolasyon rejimi ($T_{\text{hover}} \ge T_{20}$):** Ardışık iki ölçüm noktası arasında doğrusal interpolasyon uygulanır (`numpy.interp`).
+2. **Ekstrapolasyon rejimi ($T_{\text{hover}} < T_{20}$):** Test verisinin en düşük noktası (224.2 g, %20 gaz) altındaki hafif kalkış ağırlıkları için iki ayrı yaklaşım yan yana hesaplanarak model belirsizliği görünür kılınır:
+   * **Doğrusal taban:** (0 g, 0 W, %0) noktası ile %20 ölçüm noktası arasında doğru çizilir.
    * **Momentum ölçeklemeli (güç yasası):** İlk ölçüm noktasından $P \propto T^{3/2}$ ölçeklemesi yapılır:
-     $$P_{\text{hover}} = P_{20\%} \left(\frac{T_{\text{hover}}}{T_{20\%}}\right)^{3/2}$$
+     $$P_{\text{hover}} = P_{20} \left(\frac{T_{\text{hover}}}{T_{20}}\right)^{3/2}$$
      *(Bu yaklaşım düşük hızlarda sabit motor/ESC rölanti kayıplarını ihmal ettiğinden iyimser alt sınır üretir.)*
 
-Voltaj düzeltmesi: Tezgâhtaki yaklaşık $24.0\thinspace\text{V}$ ölçümünün uçuş sırasındaki nominal voltajda ($V_{\text{nom}} = 22.2\thinspace\text{V}$) eşdeğer güç çektiği varsayılırsa:
+Voltaj düzeltmesi: Tezgâhtaki yaklaşık 24.0 V ölçümünün uçuş sırasındaki nominal voltajda ($V_{\text{nom}} = 22.2\thinspace\text{V}$) eşdeğer güç çektiği varsayılırsa:
+
+$$I_{\text{hover, nom}} \approx \frac{P_{\text{hover}}}{V_{\text{nom}}}$$
 
 $$I_{\text{hover, nom}} \approx \frac{P_{\text{hover}}}{V_{\text{nom}}}$$
 
