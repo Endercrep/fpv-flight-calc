@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Bu depodaki içeriği kullanırsanız lütfen aşağıdaki gibi atıf yapın. / If you use this work, please cite it as below."
+title: "fpv-flight-calc"
+type: software
+version: "1.0.0"
+date-released: "2026-12-27"
+authors:
+  - name: Endercrep
+    website: "https://github.com/Endercrep"
+repository-code: "https://github.com/Endercrep/fpv-flight-calc"
+license: MIT
+keywords:
+  - fpv-drone
+  - flight-time
+  - thrust-to-weight
+  - battery-voltage-sag
+  - python
