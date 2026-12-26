@@ -1,4 +1,4 @@
-# fpv-flight-calc
+# FPV Dron Uçuş Süresi ve T/W Analizi
 
 Python script to estimate hover flight time, thrust-to-weight ratio (T/W), C-rate, and battery voltage sag for a 4-motor FPV drone using real motor bench test data.
 
