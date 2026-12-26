@@ -4,7 +4,7 @@ Python script to estimate hover flight time, thrust-to-weight ratio (T/W), C-rat
 
 `T-MOTOR VELOX V2207 V3 1950KV + T-MOTOR T5143S-3 (5.1x4.3x3)` test tezgâhı verilerini kullanarak 4 motorlu bir FPV dronun itki-ağırlık oranını (T/W), asılı kalma (hover) gaz yüzdesini, tahmini uçuş süresini ve pil voltaj düşüşünü (sag) hesaplayan yeniden üretilebilir Python aracı.
 
-![Kalkış Ağırlığı vs. Tahmini Uçuş Süresi ve T/W Oranı](tw_ve_ucus_suresi.png)
+![Kalkış Ağırlığı vs. Tahmini Uçuş Süresi ve T/W Oranı](gorsel/tw_ve_ucus_suresi.png)
 *6S 1300 mAh LiPo (%80 kullanılabilir kapasite) için 500–950 g kalkış ağırlığı taraması. %20 gaz sınırının (896.8 g) solundaki bölge tezgâh ölçümü içermediğinden ekstrapolasyon belirsizlik bandı olarak gösterilmiştir.*
 
 ## Problem
@@ -26,7 +26,7 @@ Baz kurulumda (`R_cell = 12 mΩ`, `I_aux = 0.35 A`, kullanılabilir kapasite `1.
 - **AUW aralığı (doğrusal taban):** `500 g` için `8.98 dk` (`T/W = 12.58`), `950 g` için `4.70 dk` (`T/W = 6.62`).
 - **Verim gözlemi:** Ölçülen elektriksel güç, ideal momentum alt sınırının yaklaşık **2.7–3.6 katı** üzerindedir; toplam verim (`P_ideal / P_elec`) `%80` gazda **`%36.8`** ile tepe yapar.
 
-![Ölçülen Güç vs. İdeal Momentum Teorisi](teori_vs_datasheet.png)
+![Ölçülen Güç vs. İdeal Momentum Teorisi](gorsel/teori_vs_datasheet.png)
 *Tek motor için tezgâh ölçüm gücü ile ideal momentum alt sınırının ve toplam sistem veriminin karşılaştırması (23.4–24.0 V, statik hava).*
 
 ## Girdiler ve Varsayımlar
