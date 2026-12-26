@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "motor_model": "T-MOTOR VELOX V2207 V3 1950KV",
+    "propeller_model": "T-MOTOR T5143S-3 (5.1x4.3x3)",
+    "source_note": "T-Motor V2207 V3 Specifications & Test Report"
+  },
+  "geometry_and_env": {
+    "motor_count": 4,
+    "prop_diameter_in": 5.1,
+    "air_density_kg_m3": 1.225,
+    "gravity_m_s2": 9.81
+  },
+  "motor_specs": {
+    "kv": 1950,
+    "config": "12N14P",
+    "weight_incl_cable_g": 37.1,
+    "idle_current_10v_a": 1.32,
+    "max_power_60s_w": 1050.5,
+    "peak_current_60s_a": 45.0
+  },
+  "drone": {
+    "auw_base_g": 650.0,
+    "auw_sweep_min_g": 500.0,
+    "auw_sweep_max_g": 950.0,
+    "auw_sweep_step_g": 50.0,
+    "aux_current_a": 0.35
+  },
+  "battery": {
+    "cells_series": 6,
+    "cell_nominal_v": 3.7,
+    "cell_full_v": 4.2,
+    "capacity_mah": 1300.0,
+    "usable_fraction": 0.80,
+    "cell_internal_resistance_mohm": 12.0
+  }
+}
