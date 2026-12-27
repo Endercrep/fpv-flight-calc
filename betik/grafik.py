@@ -10,7 +10,7 @@ from model import load_inputs, evaluate_datasheet_efficiency, sweep_auw
 KOK = Path(__file__).resolve().parent.parent
 GORSEL_DIR = KOK / "gorsel"
 
-# Stil 1 — Klasik Akademik / Makale paleti
+# Grafik renki
 BG = "#FFFFFF"
 INK = "#1A1A1A"
 MUTED = "#4A5568"
@@ -26,7 +26,7 @@ OUT_DPI = 250
 
 def _setup_style():
     plt.rcParams.update({
-        "font.family": "DejaVu Sans",  # İstersen "DejaVu Serif" yapabilirsin
+        "font.family": "DejaVu Sans",  
         "mathtext.fontset": "cm",
         "font.size": 10,
         "text.color": INK,
