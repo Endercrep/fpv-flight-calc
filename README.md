@@ -87,7 +87,7 @@ python betik/grafik.py
 https://www.t-hobby.com/products/tmotor-velox-v2207-v3-motor
 
 ## Not
-Çalışmada Github sayfası düzeni için yapay zekadan destek alınmıştır
+Çalışmada Github sayfası ve doküman düzenlemesi için yapay zekadan destek alınmıştır
 
 ## Lisans
 
